@@ -1,11 +1,150 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beasts of Prehistory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="siteHeader">
+      <div class="container headerInner">
+        <a href="index.html" class="brandLogo">
+          <span class="logoDot"></span> Beasts of Prehistory
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <section class="heroSection">
+        <div class="container heroContent">
+          <span class="heroBadge">Encyclopedia of an Extinct World</span>
+          <h1>Meet the Giants of Prehistory</h1>
+          <p>
+            Explore fascinating creatures that ruled Earth long before modern
+            humans appeared.
+          </p>
+
+          <div class="searchWrapper">
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Search by name or era (e.g. Smilodon, Eocene)..."
+              aria-label="Search prehistoric animals"
+            />
+            <button type="button" class="searchBtn" aria-label="Search">
+              🔍
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="addAnimalSection">
+        <div class="container">
+          <button
+            type="button"
+            class="submitBtn toggleFormBtn"
+            aria-expanded="false"
+            aria-controls="addAnimalForm"
+          >
+            + Add Creature
+          </button>
+          <form id="addAnimalForm" class="addAnimalForm" hidden>
+            <h2>Add a Prehistoric Creature</h2>
+            <div class="formGrid">
+              <input
+                type="text"
+                id="animalName"
+                placeholder="Name (e.g. Brontotherium)"
+                required
+              />
+              <input
+                type="text"
+                id="animalEra"
+                placeholder="Era (e.g. Eocene)"
+                required
+              />
+              <input
+                type="text"
+                id="animalImage"
+                placeholder="Image path or URL (e.g. ./assets/Smilodon.webp)"
+              />
+              <input
+                type="text"
+                id="animalDesc"
+                placeholder="Short description..."
+                required
+              />
+            </div>
+            <button type="submit" class="submitBtn">+ Add Creature</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="animalsSection">
+        <div class="container">
+          <div class="animalsGrid" id="animalsGrid">
+           
+            <article class="animalCard">
+              <a href="animal.html?id=1" class="cardLink">
+                <div class="cardImageBox">
+                  <img src="./assets/Smilodon.webp" alt="Smilodon" />
+                  <span class="eraTag">Pleistocene</span>
+                </div>
+                <div class="cardBody">
+                  <h3>Smilodon</h3>
+                  <p>
+                    The most famous saber-toothed cat with canines reaching up
+                    to 28 centimeters long.
+                  </p>
+                  <span class="cardCta">Explore species →</span>
+                </div>
+              </a>
+            </article>
+
+            <article class="animalCard">
+              <a href="animal.html?id=2" class="cardLink">
+                <div class="cardImageBox">
+                  <img src="./assets/Andrewsarchus.webp" alt="Andrewsarchus" />
+                  <span class="eraTag">Eocene</span>
+                </div>
+                <div class="cardBody">
+                  <h3>Andrewsarchus</h3>
+                  <p>
+                    A massive terrestrial predator whose skull measured nearly a
+                    meter in length.
+                  </p>
+                  <span class="cardCta">Explore species →</span>
+                </div>
+              </a>
+            </article>
+
+            <article class="animalCard">
+              <a href="animal.html?id=3" class="cardLink">
+                <div class="cardImageBox">
+                  <img src="./assets/Megatherium.webp" alt="Megatherium" />
+                  <span class="eraTag">Pliocene</span>
+                </div>
+                <div class="cardBody">
+                  <h3>Megatherium</h3>
+                  <p>
+                    A giant ground sloth the size of a modern elephant equipped
+                    with massive claws.
+                  </p>
+                  <span class="cardCta">Explore species →</span>
+                </div>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
 </html>
